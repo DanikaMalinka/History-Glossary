@@ -157,5 +157,163 @@ const topics = [
     "Terms": ["divide-et-impera", "honor-lands", "banderia-army", "urbura", "debasement", "golden-forint", "gate-tax", "customs-duty"],
     "Places": ["rozgony", "visegrad-summit", "kormocbanya", "selmecbanya", "besztercebanya"]
   }
+},
+{
+  id: "matthias",
+  name: "Matthias Corvinus",
+  sections: [
+    {
+      heading: "János Hunyadi",
+      text: "János Hunyadi was a nobleman and a successful military leader against the Ottoman Turks. After King Wladislaus I Jagiełło died, Hunyadi was elected governor, acting as regent for the young Ladislaus V. He died of the plague in 1456."
+    },
+    {
+      heading: "The Road to Power",
+      text: "Hunyadi had two sons. The elder, László Hunyadi, tried to seize power in Hungary, but the powerful Garai-Cillei league of barons opposed him. He killed Ulrik Cillei and was executed by King Ladislaus V in 1457. Fearing the Hungarian nobility, Ladislaus V then fled to Prague, taking László's younger brother, Matthias, with him as a hostage — but the king suddenly died of illness, freeing Matthias. Mihály Szilágyi, an influential baron and Hunyadi's brother-in-law, led the Hunyadi league and convinced the nobles to elect Matthias king, believing that his youth would make him easy to control."
+    },
+    {
+      heading: "Matthias and the Throne",
+      text: "Matthias was elected King of Hungary in 1458 on the frozen ice of the Danube. His early powers were sharply limited: Mihály Szilágyi ruled as governor, Matthias had to defend Hungary at his own expense, he could not introduce new taxes, he had to share power with the estates, and he was required to summon the estates together every year."
+    },
+    {
+      heading: "Early Problems",
+      text: "Matthias faced several immediate challenges: a promise to marry Catherine, daughter of George of Poděbrady, King of Bohemia; the fact that the Holy Crown of Hungary was being held in Vienna; and the ongoing Ottoman threat."
+    },
+    {
+      heading: "Consolidating His Reign",
+      text: "Matthias cooperated with the nobles to fight the Turks; Mihály Szilágyi served as a military leader until he was captured and eventually executed by the Ottomans. Matthias filled important positions with loyal supporters who depended entirely on him, gradually displacing the old baronial families from power. Under the Treaty of Wiener Neustadt (1463), he bought back the Holy Crown from Emperor Frederick III and, in return, promised the Hungarian throne to the Habsburgs should he die without a male heir. In 1471, Vitéz János and the poet Janus Pannonius conspired with dissatisfied barons to overthrow him, but Matthias defused the plot without war, relying on threats and bribery instead."
+    },
+    {
+      heading: "Economic Reforms",
+      text: "The old gate tax was replaced by the hearth tax (füstpénz), and previous exemptions were abolished so that everyone was required to pay. The thirtieth customs duty was renamed the duty of the Crown. An extraordinary war tax, collected several times a year, became the king's main source of income, funding the country's defense and its standing army — eventually making up half of all royal income."
+    },
+    {
+      heading: "Military Reforms",
+      text: "The traditional banderial army remained in use, but Matthias also introduced a new mercenary force, the Black Army, made up of professional soldiers who received a monthly salary and answered directly to the king. Its professionalism made it highly effective, but also expensive to maintain."
+    },
+    {
+      heading: "Military Campaigns",
+      text: "In 1468 and 1474, Matthias campaigned for the Bohemian throne; although he never became king of Bohemia in full, he secured Moravia and Silesia for himself and kept the title 'King of Bohemia.' Against the Ottomans, he took a more cautious approach, strengthening Hungary's southern defenses and attacking only in response to major provocation. In 1479, his general Pál Kinizsi won a decisive victory over an invading Ottoman force at the Battle of Kenyérmező in Transylvania. In 1483, the new sultan, Bayezid II, signed a peace treaty with Matthias that effectively ended Hungarian-Ottoman warfare until 1520."
+    },
+    {
+      heading: "Western Ambitions",
+      text: "Matthias sought recognition as a true European leader, with an ultimate ambition of becoming Holy Roman Emperor — a goal made plausible by his claim to the Bohemian crown, which carried one of the Empire's electoral votes. In 1482, he declared war on Frederick III, and in 1485 he occupied Vienna, making it his new capital. Despite this, the other European powers and the Pope refused to recognize his claim, and Maximilian was elected heir to the Holy Roman Empire instead."
+    },
+    {
+      heading: "Culture",
+      text: "In 1476, Matthias's wife, Beatrice of Naples, helped bring the Italian Renaissance to Hungary. Matthias assembled a famous library, the Bibliotheca Corviniana, one of the greatest collections of its time, and had Visegrád Castle rebuilt in the Renaissance style."
+    },
+    {
+      heading: "Succession",
+      text: "Matthias never had a legitimate heir. He attempted to secure the throne for his illegitimate son, János Corvin, but failed to have him recognized as successor. Without Matthias's personal authority holding it together, his highly centralized kingdom quickly fell apart after his death."
+    }
+  ],
+  glossary: {
+    "Names": ["janos-hunyadi", "laszlo-hunyadi", "mihaly-szilagyi", "ulrik-cillei", "laszlo-v", "vitez-janos", "janus-pannonius", "frederick-iii", "catherine-of-podebrady", "pal-kinizsi", "bayezid-ii", "beatrice-of-naples", "janos-corvin"],
+    "Terms": ["garai-cillei-league", "hunyadi-league", "hearth-tax", "exemptions", "duty-of-the-crown", "extraordinary-war-tax", "banderia-army", "black-army", "treaty-of-wiener-neustadt", "estates", "bibliotheca-corviniana"],
+    "Places": ["kenyermezo", "visegrad-castle", "bohemia-region", "moravia", "silesia", "vienna"]
+  }
+}
+,
+{
+  id: "age-of-exploration",
+  name: "The Age of Exploration",
+  sections: [
+    {
+      heading: "Reasons for Exploration",
+      text: "By the late 15th century, Europe's population density had grown significantly, increasing pressure to find new resources and markets. Trade with the East required large amounts of gold, driving what is often called 'Gold Hunger.' In 1453, the Ottoman Empire's conquest of Constantinople placed the existing overland trade routes to the East under Ottoman control, pushing European powers to search for alternative sea routes. Simple human curiosity about the wider world also played its part."
+    },
+    {
+      heading: "Tools of Discovery",
+      text: "New and improved maps made long ocean voyages far less risky. Instruments such as the compass and the sextant allowed sailors to determine direction and position accurately while far from land. The caravel, a new type of ship, was fast, maneuverable, and well suited to ocean crossings. Dedicated sailor schools trained a new generation of skilled navigators for these voyages."
+    },
+    {
+      heading: "Key Explorers",
+      text: "Bartholomeu Dias reached the southern tip of Africa, the Cape of Good Hope, in 1487, proving that the continent could be circumnavigated. Vasco da Gama reached India in 1497–1498, opening a direct commercial sea route between Europe and the East. Christopher Columbus crossed the Atlantic in 1492, believing he had found a new route to Asia, but instead leading to the European discovery of the Americas. At the start of the 16th century, Amerigo Vespucci was among the first to argue that these lands formed an entirely new continent rather than part of Asia; the cartographer Martin Waldseemüller later used Vespucci's name to label the continent 'America' on his maps. Between 1519 and 1522, Ferdinand Magellan's expedition completed the first circumnavigation of the globe, proving conclusively that the Earth is spherical — though Magellan himself died partway through the voyage."
+    },
+    {
+      heading: "Dividing the World Between Portugal and Spain",
+      text: "Colonization quickly created rivalry between Portugal and Spain, the two leading colonial powers. The Pope stepped in to mediate, establishing treaties that drew dividing lines across the as-yet unclaimed world. The Treaty of Tordesillas (1494) set a boundary at 46°37' W longitude in the Americas, while the Treaty of Saragossa (1529) set a further boundary at 144°30' E longitude in Asia, splitting colonial claims between the two kingdoms."
+    },
+    {
+      heading: "New Products",
+      text: "The colonies supplied Europe with valuable raw materials and introduced a range of new crops previously unknown there, including corn, sunflowers, tomatoes, potatoes, pineapple, vanilla, and pumpkin."
+    },
+    {
+      heading: "Slavery",
+      text: "Large numbers of native Americans died as a result of exploitation, violence, and diseases brought by Europeans. Colonizers increasingly viewed indigenous populations as unable to meet the demands of intensive agricultural labor, and so began importing enslaved people from Africa instead. This quickly became an extremely profitable business, with enslaved Africans forced to work in mines and on plantations as part of what became known as the Triangular Atlantic Trade."
+    },
+    {
+      heading: "The Core-Periphery Divide",
+      text: "Western Europe's economy steadily grew and modernized following the discovery of the New World, setting off an early capitalist transformation. Eastern and Central Europe, by contrast, did not share equally in this growth and gradually fell behind in economic development — a divide later described by the core-periphery theory."
+    },
+    {
+      heading: "Inflation and the Price Revolution",
+      text: "Enormous quantities of silver and gold flowed into Europe from the new colonies, dramatically increasing the money supply. This triggered the so-called Price Revolution, a sustained rise in the prices of both industrial and agricultural goods across the continent."
+    }
+  ],
+  glossary: {
+    "Names": ["bartholomeu-dias", "vasco-da-gama", "christopher-columbus", "amerigo-vespucci", "ferdinand-magellan", "martin-waldseemuller"],
+    "Terms": ["maps-tool", "compass", "sextant", "caravel", "sailor-schools", "gold-hunger", "treaty-of-tordesillas", "treaty-of-saragossa", "colony", "conquistadors", "triangular-atlantic-trade", "price-revolution", "core-periphery-theory"],
+    "Places": ["cape-of-good-hope"]
+  }
+},
+{
+  id: "reformation",
+  name: "The Reformation",
+  sections: [
+    {
+      heading: "Time and Place",
+      text: "The Reformation unfolded primarily in Germany and the Papal States over the course of the 16th century."
+    },
+    {
+      heading: "Causes of the Reformation",
+      text: "By the early 1500s, popes, bishops, and much of the clergy had developed a poor reputation for straying from original Christian values. Many patronized the arts and organized huge, costly building programs, while leading noticeably luxurious lifestyles. Simony, the selling of Church offices, and nepotism, favoring relatives for Church positions, were widespread. The Church also sold letters of indulgence, documents promising the buyer reduced punishment for sin — a practice that became one of the central targets of reformers."
+    },
+    {
+      heading: "Martin Luther",
+      text: "Martin Luther was a monk of the Augustinian order and a professor of theology who began to question official Church teaching, publicly criticizing the sale of letters of indulgence. On October 31, 1517, he nailed his Ninety-Five Theses to the church door in Wittenberg, setting off the Reformation. In 1520, Pope Leo X excommunicated Luther, and in 1521, at the Edict of Worms, Holy Roman Emperor Charles V formally declared him a heretic. While in hiding at Wartburg Castle, Luther translated the Bible from Latin into German. At the Diet of Speyer in 1529, supporters of reform issued a formal protest, giving rise to the term 'Protestantism' and eventually leading to a prolonged age of religious wars."
+    },
+    {
+      heading: "Martin Luther's Teachings",
+      text: "Luther initially intended to reform the existing Church rather than found a new one. He taught that faith in God alone, not the purchase of indulgences, was the path to salvation, and that the Bible, rather than the Pope, should be the Church's highest authority."
+    },
+    {
+      heading: "Calvinism (the Reformed Church)",
+      text: "The Reformed Church was established by Ulrich Zwingli and John Calvin. Its most important doctrine was predestination, the belief that God had already determined who would be saved. Calvinism held that if a ruler governed in an ungodly way, the people were justified in revolting against him, and it emphasized hard work as a virtue. Church governance was organized through a democratic consistory, in which presbyters took part in overseeing the Church, and in Geneva, Calvin established a theocracy, a state governed according to religious law."
+    },
+    {
+      heading: "Anabaptism",
+      text: "Thomas Müntzer rejected infant baptism, arguing that joining the Christian faith should be a choice made by the individual rather than imposed at birth. His ideas found strong support among the lower classes, but Luther firmly rejected Müntzer's teachings. Tensions tied to these radical ideas contributed to the German Peasants' War (1524–1525)."
+    },
+    {
+      heading: "Antitrinitarians",
+      text: "Antitrinitarians denied the existence of the Holy Trinity, teaching instead that there is only one God and that Jesus was merely human. Michael Servetus, one of the movement's most prominent figures, was burned at the stake in Geneva on Calvin's orders. Transylvania later became a refuge for the Unitarians, a branch of Antitrinitarian belief."
+    },
+    {
+      heading: "Effects of the Reformation",
+      text: "The printing press, invented by Johannes Gutenberg around 1440, played a major role in spreading Protestant ideas across Europe and contributed to a broader rise in education and literacy. The religious split also fueled wars of religion throughout the Holy Roman Empire and France. The Peace of Augsburg in 1555 attempted to resolve this by establishing the principle that whoever ruled a given territory could determine its official religion."
+    },
+    {
+      heading: "Key Differences: Lutheran/Protestant vs. Catholic",
+      table: {
+        headers: ["Lutheran / Protestant", "Catholic"],
+        rows: [
+          ["Salvation: faith in Jesus alone saves you.", "Salvation: both faith and good deeds save you."],
+          ["Authority: the Bible is the only highest truth.", "Authority: truth comes from both the Bible and Church teachings."],
+          ["Clergy: priests/pastors can marry and wear plain clothes.", "Clergy: priests cannot marry and wear rich, ornate garments."],
+          ["Sacraments: only 2 exist (baptism and communion).", "Sacraments: 7 sacraments exist."],
+          ["Communion: bread and wine simultaneously represent the body and blood of Christ.", "Communion: bread and wine literally transform into the body and blood of Christ."],
+          ["Saints: everyone in heaven is considered a saint.", "Saints: sainthood is officially awarded by the Church."],
+          ["Language: services are held in the local (vernacular) language.", "Language: Mass is held in Latin."],
+          ["Churches: plain, simple interiors with no statues or ornate art.", "Churches: richly decorated interiors filled with statues and artwork."]
+        ]
+      }
+    }
+  ],
+  glossary: {
+    "Names": ["martin-luther", "pope-leo-x", "charles-v", "ulrich-zwingli", "john-calvin", "thomas-muntzer", "michael-servetus", "johannes-gutenberg"],
+    "Terms": ["patronage-of-arts", "simony", "nepotism", "letters-of-indulgence", "ninety-five-theses", "excommunication", "heretic", "edict-of-worms", "diet-of-speyer", "protestantism", "predestination", "virtue", "presbyters", "consistory", "theocracy", "anabaptism", "german-peasants-war", "antitrinitarians", "unitarians", "peace-of-augsburg", "printing-press"],
+    "Places": ["germany", "wittenberg", "wartburg", "geneva", "transylvania-region"]
+  }
 }
 ];
