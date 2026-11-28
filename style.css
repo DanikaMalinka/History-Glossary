@@ -75,6 +75,35 @@ h1 {
   margin: 0 0 14px;
 }
 
+.comparison-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0 20px;
+  font-size: 0.95em;
+}
+
+.comparison-table th,
+.comparison-table td {
+  border: 1px solid var(--box-border);
+  padding: 8px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+.comparison-table th {
+  background-color: var(--box-bg);
+}
+
+@media (max-width: 480px) {
+  .comparison-table {
+    font-size: 0.85em;
+  }
+  .comparison-table th,
+  .comparison-table td {
+    padding: 6px 8px;
+  }
+}
+
 .glossary-col {
   align-self: start;
 }
