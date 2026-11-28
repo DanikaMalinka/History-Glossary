@@ -32,13 +32,42 @@ topics.forEach(function(topic) {
   // Column 2: main text
   const textCol = document.createElement("div");
   textCol.className = "main-text";
-  topic.sections.forEach(function(section) {
+    topic.sections.forEach(function(section) {
     const h3 = document.createElement("h3");
     h3.textContent = section.heading;
-    const p = document.createElement("p");
-    p.textContent = section.text;
     textCol.appendChild(h3);
-    textCol.appendChild(p);
+
+    if (section.table) {
+      const table = document.createElement("table");
+      table.className = "comparison-table";
+
+      const thead = document.createElement("thead");
+      const headRow = document.createElement("tr");
+      section.table.headers.forEach(function(headerText) {
+        const th = document.createElement("th");
+        th.textContent = headerText;
+        headRow.appendChild(th);
+      });
+      thead.appendChild(headRow);
+      table.appendChild(thead);
+
+      const tbody = document.createElement("tbody");
+      section.table.rows.forEach(function(row) {
+        const tr = document.createElement("tr");
+        row.forEach(function(cellText) {
+          const td = document.createElement("td");
+          td.textContent = cellText;
+          tr.appendChild(td);
+        });
+        tbody.appendChild(tr);
+      });
+      table.appendChild(tbody);
+      textCol.appendChild(table);
+    } else {
+      const p = document.createElement("p");
+      p.textContent = section.text;
+      textCol.appendChild(p);
+    }
   });
   row.appendChild(textCol);
 
