@@ -219,5 +219,29 @@ const words = [
   { id: "wittenberg", term: "Wittenberg", definition: "The German town where Martin Luther posted his Ninety-Five Theses on the church door in 1517.", image: "", mapBox: "12.56,51.84,12.68,51.90" },
   { id: "wartburg", term: "Wartburg Castle", definition: "The castle where Martin Luther hid and translated the Bible from Latin into German.", image: "", mapBox: "10.28,50.94,10.36,50.99" },
   { id: "geneva", term: "Geneva", definition: "The Swiss city where John Calvin established a Calvinist theocracy and where Michael Servetus was burned at the stake.", image: "", mapBox: "6.10,46.17,6.20,46.24" },
-  { id: "transylvania-region", term: "Transylvania", definition: "A region that became a refuge for Unitarian Antitrinitarians fleeing persecution elsewhere in Europe.", image: "", mapBox: "22.5,45.5,26.5,47.5" }
+  { id: "transylvania-region", term: "Transylvania", definition: "A region that became a refuge for Unitarian Antitrinitarians fleeing persecution elsewhere in Europe.", image: "", mapBox: "22.5,45.5,26.5,47.5" },
+    // --- Maria Theresa / Joseph II: Names ---
+  { id: "maria-theresa", term: "Maria Theresa", definition: "Habsburg empress (r. 1740–1780) who secured her inheritance through the Pragmatic Sanction, fought to keep her throne in the War of the Austrian Succession, and modernized the empire through enlightened absolutism.", image: "" },
+  { id: "charles-iii-hre", term: "Charles III (Charles VI)", definition: "Maria Theresa's father, who issued the Pragmatic Sanction to secure her succession across Habsburg lands.", image: "" },
+  { id: "francis-stephen-lorraine", term: "Francis Stephen of Lorraine", definition: "Maria Theresa's husband, elected Holy Roman Emperor since the imperial crown itself could not pass to a woman directly.", image: "" },
+  { id: "joseph-ii", term: "Joseph II", definition: "Maria Theresa's son and successor (r. 1780–1790), who pursued radical centralizing reforms through decree and refused formal coronation as King of Hungary.", image: "" },
+  { id: "count-kaunitz", term: "Count Kaunitz", definition: "Austria's leading statesman and state chancellor, architect of Austria's diplomatic realignment with France before the Seven Years' War.", image: "" },
+  { id: "jozsef-urmenyi", term: "József Ürményi", definition: "The chief architect of the 1777 Ratio Educationis, Hungary's new national education framework.", image: "" },
+
+  // --- Maria Theresa / Joseph II: Terms ---
+  { id: "pragmatic-sanction", term: "Pragmatic Sanction", definition: "A legal decree issued by Charles III allowing his daughter Maria Theresa to inherit all Habsburg lands despite being a woman.", image: "" },
+  { id: "anti-habsburg-coalition", term: "Anti-Habsburg Coalition", definition: "An alliance of Prussia, Bavaria, France, and Spain formed to oppose Maria Theresa's inheritance of the Habsburg throne.", image: "" },
+  { id: "enlightened-absolutism", term: "Enlightened Absolutism", definition: "A style of rule in which the monarch governed by decree rather than through the estates, used to modernize the Habsburg empire after the Seven Years' War.", image: "" },
+  { id: "tariff-regulation", term: "Tariff Regulation (1754)", definition: "A customs reform creating a double border system, designating Austria as industrial and Hungary as agricultural, which held back Hungarian industrial development.", image: "" },
+  { id: "urbarium", term: "Urbarium (1767)", definition: "A unified set of rules on peasant working hours and wages in Hungary, introduced to curb peasant uprisings.", image: "" },
+  { id: "ratio-educationis", term: "Ratio Educationis (1777)", definition: "An education reform replacing church-run schools with state schools, introducing a national curriculum and compulsory education from age six to twelve.", image: "" },
+  { id: "theresianum", term: "Theresianum", definition: "An elite educational institution founded under Maria Theresa.", image: "" },
+  { id: "decree-on-toleration", term: "Decree on Toleration (1781)", definition: "A decree by Joseph II recognizing all Christian denominations and allowing their members greater access to higher positions.", image: "" },
+  { id: "language-decree", term: "Language Decree (1784)", definition: "A decree by Joseph II making German the empire's official administrative language, replacing Latin and provoking a Hungarian nationalist backlash.", image: "" },
+  { id: "decree-on-serfdom", term: "Decree on Serfdom (1785)", definition: "A decree by Joseph II guaranteeing serfs' freedom of movement, aimed at protecting the state's tax base.", image: "" },
+  { id: "decree-on-names-of-jews", term: "Decree on the Names of Jews (1787)", definition: "A decree by Joseph II requiring all Jews in the Habsburg Empire to adopt German family names.", image: "" },
+  { id: "reverse-canossa", term: "Reverse Canossa", definition: "A term describing Joseph II's deathbed withdrawal of nearly all his decrees, reversing most of his own reforms.", image: "" },
+  { id: "census-1787", term: "National Census (1787)", definition: "A census conducted under Joseph II to count potential taxpayers and men eligible for military recruitment.", image: "" },
+  { id: "hungarian-diet", term: "Hungarian Diet", definition: "Hungary's traditional assembly of estates, never summoned by Joseph II during his reign.", image: "" },
+  { id: "county-system", term: "County System", definition: "Hungary's traditional system of local administration, abolished by Joseph II and replaced with ten royally administered units.", image: "" }
 ];
