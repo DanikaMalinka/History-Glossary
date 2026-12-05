@@ -315,5 +315,72 @@ const topics = [
     "Terms": ["patronage-of-arts", "simony", "nepotism", "letters-of-indulgence", "ninety-five-theses", "excommunication", "heretic", "edict-of-worms", "diet-of-speyer", "protestantism", "predestination", "virtue", "presbyters", "consistory", "theocracy", "anabaptism", "german-peasants-war", "antitrinitarians", "unitarians", "peace-of-augsburg", "printing-press"],
     "Places": ["germany", "wittenberg", "wartburg", "geneva", "transylvania-region"]
   }
+},,
+{
+  id: "maria-theresa-joseph-ii",
+  name: "Maria Theresa and Joseph II",
+  sections: [
+    {
+      heading: "Charles III and the Succession",
+      text: "Charles III (as Holy Roman Emperor, Charles VI) made it possible for his daughter Maria Theresa to inherit the Habsburg throne by issuing the Pragmatic Sanction, which applied across all Habsburg lands. Within the Holy Roman Empire itself, however, the imperial crown could only be won through election, so the electors instead chose Maria Theresa's husband, Francis Stephen of Lorraine, as emperor. Despite the Pragmatic Sanction, an Anti-Habsburg Coalition of Prussia, Bavaria, France, and Spain formed to oppose her inheritance."
+    },
+    {
+      heading: "The War of the Austrian Succession (1740–1748)",
+      text: "In 1740, Prussia, refusing to recognize Maria Theresa as a legitimate ruler, attacked Austria and occupied Silesia, a rich industrial region. In 1741–1742, Bavaria, with French support, secured the imperial crown for itself, but the Bavarian ruler died in 1745. Austrian military operations recovered occupied Bohemia and reattached it to the crown, while diplomacy produced separate peace treaties with Bavaria and Prussia. Maria Theresa was finally recognized as empress, but at the cost of losing Silesia to Prussia. In exchange for a tax exemption, the Hungarian estates provided Austria with 35,000 soldiers during the war."
+    },
+    {
+      heading: "The Seven Years' War (1756–1763)",
+      text: "Maria Theresa sought to reclaim Silesia from Prussia. At the same time, Britain and France were locked in colonial rivalry overseas. These two separate conflicts merged into one war, with France allying with Austria, and Britain allying with Prussia. Prussia won the war, keeping Silesia and earning recognition as a European great power. Britain also emerged victorious, gaining Canada and Florida. Maria Theresa failed to reclaim her lost province, and France and Spain, on the losing side, lost several of their colonies."
+    },
+    {
+      heading: "Enlightened Absolutism",
+      text: "After the Seven Years' War, Austria recognized that its standing as a great European power had weakened, and set modernization as its central goal in order to remain one. The chosen method was enlightened absolutism: ruling by royal decree rather than through the estates, which were no longer regularly called together and had to accept the monarch's orders, including the abolition of their tax exemptions. This modernization took the form of major social and economic reforms."
+    },
+    {
+      heading: "Tariff Regulation (1754)",
+      text: "Maria Theresa introduced a double border system, dividing the empire into an industrial zone, Austria, and an agricultural zone, Hungary. The aim was to strengthen Austrian industry by securing a stable, cheap source of raw materials from Hungary, while the new customs rates also provided an indirect way to make Hungarian nobles pay taxes. In practice, this arrangement held back Hungary's own industrial development."
+    },
+    {
+      heading: "Urbarium (1767)",
+      text: "The Urbarium introduced a unified set of rules governing peasants' working hours and wages across Hungary, issued in response to a wave of peasant uprisings occurring throughout the empire."
+    },
+    {
+      heading: "Ratio Educationis (1777)",
+      text: "The Ratio Educationis replaced church-funded schools with state schools, made education compulsory for children aged six to twelve, and introduced a national curriculum. Maria Theresa was also a skilled promoter of her own reforms, and under her reign the Theresianum, an elite educational institution, was founded."
+    },
+    {
+      heading: "The Reign of Joseph II",
+      text: "Joseph II refused to be formally crowned King of Hungary, a decision that amounted to a rejection of Hungary's traditional autonomy, since he sought a single, strong, unified empire instead. He never summoned the Hungarian Diet and governed his territories entirely through decrees."
+    },
+    {
+      heading: "Administrative Reforms",
+      text: "Joseph II abolished the traditional county system, replacing it with ten administrative units overseen by royally appointed superintendents, and stripped the nobility of its privileged status. A national census conducted in 1787 counted potential taxpayers and men eligible for military recruitment."
+    },
+    {
+      heading: "Church Reforms: the Decree on Toleration (1781)",
+      text: "The Decree on Toleration recognized all Christian denominations and allowed their members to hold higher positions than before, with the aim of unifying the population and strengthening a broadly Christian empire. Only religious orders engaged in teaching or healing were permitted to continue operating."
+    },
+    {
+      heading: "The Language Decree (1784)",
+      text: "German became the empire's official administrative language, replacing Latin in jurisdiction, administration, and higher education. This policy provoked a nationalist backlash in Hungary, fueling a surge of interest in Hungarian culture, folk music, fashion, and literature in reaction against the imposition of German."
+    },
+    {
+      heading: "The Decree on Serfdom (1785)",
+      text: "Since the 1767 Urbarium had not always been properly enforced, this decree guaranteed serfs' freedom of movement. Joseph II's underlying motivation was to protect the state's tax-paying population."
+    },
+    {
+      heading: "The Decree on the Names of Jews (1787)",
+      text: "This decree required all Jews living in the Habsburg Empire to adopt a German family name. In practice, it opened the door to corruption, since officials could be bribed to assign more favorable names."
+    },
+    {
+      heading: "\"A Notable Stroke of the Pen\"",
+      text: "On his deathbed, Joseph II withdrew almost all of his decrees, an act sometimes referred to as a reverse Canossa. He left only three in place: the Decree on Toleration, the Decree on Serfdom, and the decree regulating the status of priests."
+    }
+  ],
+  glossary: {
+    "Names": ["maria-theresa", "charles-iii-hre", "francis-stephen-lorraine", "joseph-ii", "count-kaunitz", "jozsef-urmenyi"],
+    "Terms": ["pragmatic-sanction", "anti-habsburg-coalition", "enlightened-absolutism", "tariff-regulation", "urbarium", "ratio-educationis", "theresianum", "decree-on-toleration", "language-decree", "decree-on-serfdom", "decree-on-names-of-jews", "reverse-canossa", "census-1787", "hungarian-diet", "county-system"],
+    "Places": ["silesia", "bohemia-region", "vienna"]
+  }
 }
 ];
