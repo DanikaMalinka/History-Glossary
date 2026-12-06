@@ -4,6 +4,7 @@ const imageEl = document.getElementById("def-image");
 const textEl = document.getElementById("def-text");
 const closeBtn = document.getElementById("close-btn");
 const contentEl = document.getElementById("content");
+const routeMapQueue = [];
 
 function createGlossaryLink(wordId) {
   const word = words.find(function(w) { return w.id === wordId; });
@@ -63,7 +64,12 @@ topics.forEach(function(topic) {
       });
       table.appendChild(tbody);
       textCol.appendChild(table);
-    } else {
+    } else if (section.routeMap) {
+      const mapDiv = document.createElement("div");
+      mapDiv.id = section.routeMap.elementId;
+      mapDiv.className = "route-map";
+      textCol.appendChild(mapDiv);
+      routeMapQueue.push(section.routeMap); } else {
       const p = document.createElement("p");
       p.textContent = section.text;
       textCol.appendChild(p);
@@ -89,7 +95,39 @@ topics.forEach(function(topic) {
 
   contentEl.appendChild(row);
 });
+function initRouteMap(config) {
+  const map = L.map(config.elementId).setView([25, -20], 2);
+  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}', {
+    maxZoom: 18,
+    attribution: 'Tiles &copy; Esri'
+  }).addTo(map);
 
+  const overlays = {};
+
+  config.routes.forEach(function(route) {
+    const group = L.layerGroup();
+
+    const line = L.polyline(route.coords, { color: route.color, weight: 3 });
+    line.bindPopup("<strong>" + route.name + "</strong><br>" + route.period);
+    line.addTo(group);
+
+    const start = route.coords[0];
+    const end = route.coords[route.coords.length - 1];
+    L.circleMarker(start, { radius: 5, color: route.color, fillOpacity: 1 })
+      .bindPopup(route.name + " — departure")
+      .addTo(group);
+    L.circleMarker(end, { radius: 5, color: route.color, fillOpacity: 1 })
+      .bindPopup(route.name + " — " + route.period)
+      .addTo(group);
+
+    group.addTo(map);
+    overlays[route.name + " (" + route.period + ")"] = group;
+  });
+
+  L.control.layers(null, overlays, { collapsed: false }).addTo(map);
+}
+
+routeMapQueue.forEach(initRouteMap);
 function showDefinition(id) {
   const word = words.find(function(w) { return w.id === id; });
   if (!word) return;
