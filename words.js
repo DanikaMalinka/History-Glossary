@@ -243,5 +243,35 @@ const words = [
   { id: "reverse-canossa", term: "Reverse Canossa", definition: "A term describing Joseph II's deathbed withdrawal of nearly all his decrees, reversing most of his own reforms.", image: "" },
   { id: "census-1787", term: "National Census (1787)", definition: "A census conducted under Joseph II to count potential taxpayers and men eligible for military recruitment.", image: "" },
   { id: "hungarian-diet", term: "Hungarian Diet", definition: "Hungary's traditional assembly of estates, never summoned by Joseph II during his reign.", image: "" },
-  { id: "county-system", term: "County System", definition: "Hungary's traditional system of local administration, abolished by Joseph II and replaced with ten royally administered units.", image: "" }
+  { id: "county-system", term: "County System", definition: "Hungary's traditional system of local administration, abolished by Joseph II and replaced with ten royally administered units.", image: "" },
+    // --- Industrial Revolution: Names ---
+  { id: "james-watt", term: "James Watt", definition: "Scottish engineer who introduced his improved steam engine in 1769, making steam the dominant new power source for industry.", image: "" },
+  { id: "john-mcadam", term: "John McAdam", definition: "Scottish engineer who developed the macadam road, a durable road-building method that supported the growth of trade and industry.", image: "" },
+  { id: "robert-fulton", term: "Robert Fulton", definition: "American inventor whose 1807 steamboat freed water transport from dependence on wind and weather.", image: "" },
+  { id: "george-stephenson", term: "George Stephenson", definition: "English engineer who introduced the steam locomotive in 1825, driving the creation of railroads and revolutionizing transportation.", image: "" },
+
+  // --- Industrial Revolution: Terms ---
+  { id: "agricultural-revolution", term: "Agricultural Revolution", definition: "A major improvement in 18th-century farming methods, including enclosure and crop rotation, which boosted food production and supported population growth.", image: "" },
+  { id: "enclosure", term: "Enclosure", definition: "The practice of wealthy landowners buying up small local farms and consolidating them into large enclosed fields.", image: "" },
+  { id: "crop-rotation", term: "Crop Rotation", definition: "A farming method of alternating different crops on the same land across seasons, greatly improving agricultural efficiency.", image: "" },
+  { id: "flying-shuttle", term: "Flying Shuttle", definition: "An early textile invention that sped up the weaving process, part of the wave of innovation that transformed the textile industry.", image: "" },
+  { id: "spinning-jenny", term: "Spinning Jenny", definition: "A multi-spindle spinning device that greatly increased the speed of thread production during the Industrial Revolution.", image: "" },
+  { id: "spinning-mule", term: "Spinning Mule", definition: "An advanced spinning machine combining features of earlier devices to produce strong, fine thread efficiently.", image: "" },
+  { id: "power-loom", term: "Power Loom", definition: "A mechanized loom, initially water-powered, that dramatically increased the speed and scale of textile weaving.", image: "" },
+  { id: "steam-engine", term: "Steam Engine", definition: "A machine introduced by James Watt in 1769 that used steam power to drive industrial machinery, replacing water power as the main energy source.", image: "" },
+  { id: "macadam-road", term: "Macadam Road", definition: "A durable road-surfacing method developed by John McAdam, essential to supporting growing trade and industrial transport.", image: "" },
+  { id: "canals", term: "Canals", definition: "Man-made waterways built alongside new roads for drainage and to support the transport of goods during industrialization.", image: "" },
+  { id: "steamboat", term: "Steamboat", definition: "A steam-powered boat, introduced by Robert Fulton in 1807, that allowed water transport independent of wind conditions.", image: "" },
+  { id: "steam-locomotive", term: "Steam Locomotive", definition: "A steam-powered train engine, introduced by George Stephenson in 1825, that drove the creation of railroads and transformed transportation.", image: "" },
+  { id: "urbanisation", term: "Urbanisation", definition: "The rapid growth of cities and towns as rural populations moved to urban centers to work in new industries.", image: "" },
+  { id: "industrial-city", term: "Industrial City", definition: "A city that grew rapidly around manufacturing and factories during the Industrial Revolution, typically divided into business, middle-class, and working-class zones.", image: "" },
+  { id: "slum", term: "Slum", definition: "An overcrowded, impoverished urban district where industrial workers typically lived during the Industrial Revolution.", image: "" },
+  { id: "trade-unions", term: "Trade Unions", definition: "Organizations representing workers' interests against factory owners and politicians, formed in response to harsh working conditions.", image: "" },
+  { id: "chartism", term: "Chartism", definition: "A working-class political movement campaigning for universal suffrage and greater representation in Parliament.", image: "" },
+  { id: "factory-act-1833", term: "Factory Act (1833)", definition: "British legislation limiting the working hours of women and children in factories.", image: "" },
+  { id: "mine-act-1842", term: "Mines Act (1842)", definition: "British legislation banning women and children under the age of 10 from working in mines.", image: "" },
+  { id: "bank-of-england", term: "Bank of England", definition: "Britain's central bank, which provided loans to businessmen to finance new industrial ventures.", image: "" },
+
+  // --- Industrial Revolution: Places (with maps) ---
+  { id: "england", term: "England", definition: "The country where the First Industrial Revolution began, driven by agricultural improvements, textile innovation, and steam power.", image: "", mapBox: "-5.7,49.9,1.8,55.8" }
 ];
