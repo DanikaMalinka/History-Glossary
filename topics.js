@@ -249,6 +249,43 @@ const topics = [
     {
       heading: "Inflation and the Price Revolution",
       text: "Enormous quantities of silver and gold flowed into Europe from the new colonies, dramatically increasing the money supply. This triggered the so-called Price Revolution, a sustained rise in the prices of both industrial and agricultural goods across the continent."
+    },    {
+      heading: "Routes of Adventure",
+      routeMap: {
+        elementId: "exploration-routes-map",
+        routes: [
+          {
+            name: "Bartholomeu Dias",
+            period: "1487–1488",
+            color: "#e67e22",
+            coords: [[38.72, -9.14], [21.0, -17.0], [-15.0, 12.0], [-33.92, 18.42]]
+          },
+          {
+            name: "Vasco da Gama",
+            period: "1497–1498",
+            color: "#2980b9",
+            coords: [[38.72, -9.14], [-15.0, 12.0], [-33.92, 18.42], [-25.0, 35.0], [-4.05, 39.67], [11.26, 75.78]]
+          },
+          {
+            name: "Christopher Columbus",
+            period: "1492",
+            color: "#c0392b",
+            coords: [[37.21, -6.94], [28.12, -15.44], [24.0, -74.5]]
+          },
+          {
+            name: "Amerigo Vespucci",
+            period: "1499–1502",
+            color: "#16a085",
+            coords: [[10.0, -65.0], [-23.55, -46.63]]
+          },
+          {
+            name: "Ferdinand Magellan",
+            period: "1519–1522",
+            color: "#8e44ad",
+            coords: [[37.39, -5.98], [10.0, -40.0], [-34.6, -58.38], [-52.3, -69.0], [-10.0, -140.0], [10.32, 123.89], [-33.9, 18.4], [37.39, -5.98]]
+          }
+        ]
+      }
     }
   ],
   glossary: {
@@ -381,6 +418,53 @@ const topics = [
     "Names": ["maria-theresa", "charles-iii-hre", "francis-stephen-lorraine", "joseph-ii", "count-kaunitz", "jozsef-urmenyi"],
     "Terms": ["pragmatic-sanction", "anti-habsburg-coalition", "enlightened-absolutism", "tariff-regulation", "urbarium", "ratio-educationis", "theresianum", "decree-on-toleration", "language-decree", "decree-on-serfdom", "decree-on-names-of-jews", "reverse-canossa", "census-1787", "hungarian-diet", "county-system"],
     "Places": ["silesia", "bohemia-region", "vienna"]
+  }
+},,
+{
+  id: "industrial-revolution",
+  name: "The First Industrial Revolution",
+  sections: [
+    {
+      heading: "Time and Place",
+      text: "The First Industrial Revolution took place roughly between 1760 and 1850, beginning in England."
+    },
+    {
+      heading: "The Agricultural Revolution",
+      text: "Over the course of the 18th century, farming methods improved dramatically. Wealthy landowners bought up the small plots of local farmers and consolidated them into large enclosed fields, a process known as enclosure. The introduction of crop rotation made agriculture significantly more efficient."
+    },
+    {
+      heading: "Demographic Change",
+      text: "As enclosure spread, displaced farmers either moved to the growing cities or became tenants working the land of wealthy landowners. Britain's population grew from roughly 6 million to 18 million, driven by more efficient agriculture: greater food production meant less starvation and better overall resistance to disease, which together allowed the population to expand rapidly."
+    },
+    {
+      heading: "Economic Transformation",
+      text: "Former farmers moving into cities created a new, cheap urban labor force for industry. Wealthy landowners, early banks, and farmers who had managed to save money all invested in industry, opening factories and textile manufactures. The Bank of England provided loans to businessmen to help finance these new ventures. Agriculture supplied raw materials for industry, such as wool, coal, and iron, while Britain's colonies supplied additional cheap resources, including cotton, which was imported in large quantities."
+    },
+    {
+      heading: "The Textile Industry and Its Innovations",
+      text: "Britain's large sheep population provided a ready domestic supply of wool, while cotton was imported from India and America, and silk and linen were acquired through trade. As the population grew, so did demand for textiles, but traditional hand spinning and weaving were far too slow to keep up. A series of new inventions transformed the industry: the flying shuttle, the spinning jenny, the spinning mule, and the power loom, all initially powered by water."
+    },
+    {
+      heading: "The Steam Engine and New Infrastructure",
+      text: "In 1769, James Watt introduced his improved steam engine, and steam quickly became the new dominant source of industrial power, dramatically boosting production. This growth created a need for better infrastructure to support trade and industrialization, including macadam roads, developed by John McAdam, and canals built alongside them for drainage and transport."
+    },
+    {
+      heading: "Consequences of the Steam Engine",
+      text: "Robert Fulton's steamboat, introduced in 1807, freed water transport from its dependence on wind and weather. George Stephenson's steam locomotive, introduced in 1825, created enormous demand for railroads, generating millions of new jobs and boosting iron and coal mining. Together, these innovations revolutionized transportation: they made it fast and cheap to move both raw materials and finished goods, allowed agricultural products to be shipped much further, and introduced an entirely new method of public transportation."
+    },
+    {
+      heading: "Further Economic and Social Results",
+      text: "Factories evolved rapidly as machines increasingly replaced human labor, allowing enormous quantities of goods to be produced. Strong population growth and greater food availability led to a healthier population overall, supported by advances in medicine and hygiene, including the wider use of soap. Urbanisation accelerated as industrial cities and manufacturing towns sprang up, drawing people from villages to serve as cheap urban labor, and giving rise to entirely new industrial regions. Within these growing cities, distinct zones emerged: a central business district, middle-class suburbs, and overcrowded slums housing the working poor."
+    },
+    {
+      heading: "Working Conditions",
+      text: "Factory labor typically meant 12 to 14 hours of work, six days a week, for very low wages. Women were especially common in the textile industry, and child labor was considered entirely normal. These harsh conditions eventually led to demonstrations and riots, and to the rise of trade unions, which represented workers' interests against factory owners and politicians and encouraged members to support one another. Chartism emerged as a political movement of the working class campaigning for universal suffrage and proper representation in Parliament. In response to growing pressure, the Factory Act of 1833 limited the working hours of women and children, and the Mines Act of 1842 banned women and children under the age of 10 from working in mines. Out of all this, an entirely new social class — the industrial factory worker — was born."
+    }
+  ],
+  glossary: {
+    "Names": ["james-watt", "john-mcadam", "robert-fulton", "george-stephenson"],
+    "Terms": ["agricultural-revolution", "enclosure", "crop-rotation", "flying-shuttle", "spinning-jenny", "spinning-mule", "power-loom", "steam-engine", "macadam-road", "canals", "steamboat", "steam-locomotive", "urbanisation", "industrial-city", "slum", "trade-unions", "chartism", "factory-act-1833", "mine-act-1842", "bank-of-england"],
+    "Places": ["england"]
   }
 }
 ];
